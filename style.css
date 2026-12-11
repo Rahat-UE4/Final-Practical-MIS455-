@@ -93,3 +93,95 @@ body::before {
     color: #ffffff;
     transform: translateY(-1px);
 }
+
+.floatingSearch {
+    top: 8px;
+    z-index: 1020;
+    background-color: rgba(255, 250, 240, 0.96);
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.1);
+}
+
+.searchTitle {
+    color: #166534;
+    letter-spacing: 0.5px;
+}
+
+.primaryBtn {
+    background: linear-gradient(135deg, #0f3d21 0%, #166534 100%);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 4px 10px rgba(15, 61, 33, 0.22);
+    transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.primaryBtn:hover,
+.primaryBtn:focus {
+    background: linear-gradient(135deg, #166534 0%, #15803d 100%);
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(15, 61, 33, 0.3);
+}
+
+.secondaryDarkBtn {
+    background: linear-gradient(135deg, #0f3d21 0%, #166534 100%);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 4px 10px rgba(15, 61, 33, 0.22);
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.secondaryDarkBtn:hover,
+.secondaryDarkBtn:focus {
+    background: linear-gradient(135deg, #166534 0%, #15803d 100%);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.recipeBtn {
+    background: linear-gradient(135deg, #0f3d21 0%, #166534 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(15, 61, 33, 0.22);
+    transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.recipeBtn:hover,
+.recipeBtn:focus {
+    background: linear-gradient(135deg, #166534 0%, #15803d 100%);
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(15, 61, 33, 0.3);
+}
+
+.mealIdBadge {
+    background-color: #0f3d21;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.mealCard {
+    border: 1px solid rgba(180, 140, 90, 0.28);
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: rgba(255, 250, 240, 0.88);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+.mealImg {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.mealInstructions {
+    max-height: 125px;
+    overflow-y: auto;
+    font-size: 0.88rem;
+    color: #334155;
+    background-color: rgba(255, 248, 235, 0.85);
+    padding: 10px;
+    border-radius: 8px;
+}
