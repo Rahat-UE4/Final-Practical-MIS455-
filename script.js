@@ -103,3 +103,57 @@ function showAllMeals() {
     showAllBtn.classList.add("d-none");
     statusBox.innerHTML = "Showing all <b>" + allMeals.length + "</b> meals.";
 }
+
+function getRandomMeal() {
+    let resultsArea = document.getElementById("mealResults");
+    let statusBox = document.getElementById("statusBox");
+    let alertArea = document.getElementById("alertArea");
+    let showAllBtn = document.getElementById("showAllBtn");
+
+    resultsArea.innerHTML = "";
+    alertArea.innerHTML = "";
+    showAllBtn.classList.add("d-none");
+    statusBox.textContent = "Picking a random meal for you...";
+    window.scrollTo(0, 0);
+
+    fetch("https://www.themealdb.com/api/json/v1/1/random.php")
+        .then(response => response.json())
+        .then(data => {
+            if (data.meals && data.meals.length > 0) {
+                allMeals = data.meals;
+                document.getElementById("mealInput").value = allMeals[0].strMeal;
+                renderMeals(1);
+                statusBox.innerHTML = "Random Pick: <b>" + allMeals[0].strMeal + "</b>";
+            }
+        });
+}
+
+function quickPick(keyword) {
+    document.getElementById("mealInput").value = keyword;
+    searchMeals();
+}
+
+function showPopularSection() {
+    window.scrollTo(0, 0);
+    let banner = document.getElementById("popularBanner");
+    banner.scrollIntoView({ behavior: "smooth" });
+}
+
+function openRecipeModal(index) {
+    let meal = allMeals[index];
+    document.getElementById("modalMealTitle").textContent = "Recipe Details";
+    document.getElementById("modalMealBody").innerHTML = `
+        <h4 class="fw-bold text-center mb-3">${meal.strMeal}</h4>
+        <img src="${meal.strMealThumb}" alt="${meal.strMeal}" class="modalRecipeImg mb-3">
+        <p class="mb-2 text-center">
+            <span class="badge mealIdBadge me-1">Category: ${meal.strCategory}</span>
+            <span class="badge bg-dark">Cuisine: ${meal.strArea}</span>
+        </p>
+        <h6 class="fw-bold mt-3">Cooking Instructions:</h6>
+        <p style="white-space: pre-line;">${meal.strInstructions}</p>
+    `;
+
+    let modalElement = document.getElementById("recipeModal");
+    let recipeModal = new bootstrap.Modal(modalElement);
+    recipeModal.show();
+}
