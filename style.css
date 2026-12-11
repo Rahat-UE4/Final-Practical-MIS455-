@@ -39,3 +39,57 @@ body::before {
 .brandTagline {
     color: #dcfce7;
 }
+
+.navBarCustom {
+    background-color: #0f3d21;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    border-bottom: 2px solid #4ade80;
+}
+
+.heroBanner {
+    background: linear-gradient(135deg, rgba(132, 170, 61, 0.78) 0%, rgba(111, 146, 47, 0.72) 100%);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #0f172a;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+.heroSubtext {
+    color: #1e293b;
+}
+
+.popularLabel {
+    color: #0f172a;
+}
+
+.navOutlineBtn {
+    background: linear-gradient(135deg, #84aa3d 0%, #6f922f 100%);
+    color: #0f172a;
+    border: none;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.navOutlineBtn:hover,
+.navOutlineBtn:focus {
+    background: linear-gradient(135deg, #96be49 0%, #7ca136 100%);
+    color: #0f172a;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+}
+
+.pillBtn {
+    background-color: rgba(255, 250, 240, 0.94);
+    color: #0f172a;
+    border: none;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.pillBtn:hover,
+.pillBtn:focus {
+    background-color: #0f3d21;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
