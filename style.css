@@ -185,3 +185,38 @@ body::before {
     padding: 10px;
     border-radius: 8px;
 }
+
+.warmModalContent {
+    background-color: #fdf6e7;
+    color: #0f172a;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.25);
+}
+
+.warmModalFooter {
+    background-color: #faeed6;
+    border-top: 1px solid rgba(15, 61, 33, 0.12);
+}
+
+.modalHeaderLeaf {
+    background: linear-gradient(135deg, #0f3d21 0%, #166534 100%);
+    border-bottom: none;
+}
+
+.modalRecipeImg {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.siteFooter {
+    background: linear-gradient(135deg, #14532d 0%, #166534 55%, #15803d 100%);
+    color: #ffffff;
+    border-top: 2px solid #4ade80;
+}
+
+.footerSub {
+    color: #dcfce7;
+}
