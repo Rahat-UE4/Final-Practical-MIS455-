@@ -52,7 +52,7 @@ function searchMeals() {
                     if (showCount > allMeals.length) {
                         showCount = allMeals.length;
                     }
-
+                    renderMeals(showCount);
                     statusBox.innerHTML = "Showing <b>" + showCount + "</b> of <b>" + allMeals.length + "</b> meals found.";
 
                     if (allMeals.length > showCount) {
@@ -61,4 +61,45 @@ function searchMeals() {
                 }
             });
     }
+}
+function renderMeals(count) {
+    let resultsArea = document.getElementById("mealResults");
+    resultsArea.innerHTML = "";
+
+    for (let i = 0; i < count; i = i + 1) {
+        let meal = allMeals[i];
+        let mealTitle = meal.strCategory + " | " + meal.strArea;
+
+        let col = document.createElement("div");
+        col.className = "col-md-6 col-lg-4";
+
+        col.innerHTML = `
+            <div class="card mealCard h-100">
+                <img src="${meal.strMealThumb}" alt="${meal.strMeal}" class="mealImg">
+                <div class="card-body d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="badge mealIdBadge">ID: ${meal.idMeal}</span>
+                        <span class="badge bg-secondary">${meal.strArea}</span>
+                    </div>
+                    <h3 class="h5 card-title fw-bold mb-1">${meal.strMeal}</h3>
+                    <p class="text-muted small mb-2"><b>Title:</b> ${mealTitle}</p>
+                    <p class="card-text mealInstructions mb-3"><b>Instructions:</b> ${meal.strInstructions}</p>
+                    <button type="button" class="btn recipeBtn btn-sm mt-auto fw-semibold py-2" onclick="openRecipeModal(${i})">
+                        Read Full Recipe
+                    </button>
+                </div>
+            </div>
+        `;
+
+        resultsArea.appendChild(col);
+    }
+}
+
+function showAllMeals() {
+    let showAllBtn = document.getElementById("showAllBtn");
+    let statusBox = document.getElementById("statusBox");
+
+    renderMeals(allMeals.length);
+    showAllBtn.classList.add("d-none");
+    statusBox.innerHTML = "Showing all <b>" + allMeals.length + "</b> meals.";
 }
