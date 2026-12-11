@@ -89,6 +89,27 @@
 
         <div id="mealResults" class="row g-4"></div>
     </main>
+    <div class="modal fade" id="recipeModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content warmModalContent">
+                <div class="modal-header modalHeaderLeaf text-white">
+                    <h5 class="modal-title fw-bold" id="modalMealTitle">Recipe Details</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="modalMealBody"></div>
+                <div class="modal-footer warmModalFooter">
+                    <button type="button" class="btn secondaryDarkBtn btn-sm px-3" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="siteFooter py-3 mt-auto">
+        <div class="container text-center small">
+            <p class="m-0 fw-semibold">Culinary Compass &copy; 2026</p>
+            <p class="m-0 footerSub">Developed by <b>Rahat Sahriar</b> | ID: 2330385</p>
+        </div>
+    </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
 </body>
