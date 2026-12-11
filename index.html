@@ -26,6 +26,39 @@
             <p class="small m-0 mt-1 brandTagline">Discover Global Flavors & Step-by-Step Recipes</p>
         </div>
     </header>
+    <nav class="navbar navBarCustom py-2">
+        <div class="container justify-content-center">
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+                <button type="button" class="btn navOutlineBtn btn-sm px-4 fw-semibold" onclick="getRandomMeal()">
+                    Random Meal
+                </button>
+                <button type="button" class="btn navOutlineBtn btn-sm px-4 fw-semibold" onclick="showPopularSection()">
+                    Popular Pick
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-3 flex-grow-1">
+        <div id="popularBanner" class="heroBanner p-3 p-md-4 mb-3 rounded-3">
+            <div class="row align-items-center g-3">
+                <div class="col-lg-7">
+                    <h2 class="h4 fw-bold mb-1">Navigate Your Next Favorite Dish</h2>
+                    <p class="mb-0 small heroSubtext">Search any meal by name, control how many recipes appear, or explore a random dish from around the world.</p>
+                </div>
+                <div class="col-lg-5">
+                    <p class="small fw-semibold mb-2 popularLabel">Popular Picks (Click to Search):</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <button type="button" class="btn btn-sm pillBtn fw-medium" onclick="quickPick('Chicken')">Chicken</button>
+                        <button type="button" class="btn btn-sm pillBtn fw-medium" onclick="quickPick('Pasta')">Pasta</button>
+                        <button type="button" class="btn btn-sm pillBtn fw-medium" onclick="quickPick('Beef')">Beef</button>
+                        <button type="button" class="btn btn-sm pillBtn fw-medium" onclick="quickPick('Burger')">Burger</button>
+                        <button type="button" class="btn btn-sm pillBtn fw-medium" onclick="quickPick('Cake')">Cake</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
 </body>
